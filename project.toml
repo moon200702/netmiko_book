@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "network-edge-backup"
+version = "1.0.0"
+description = "企業級 Edge 端異質網路設備（Cisco, Aruba, Fortinet）多執行緒自動化平行備份工具"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Network Automation Team", email = "netops@yourcompany.com" }
+]
+keywords = ["netmiko", "automation", "backup", "cisco", "aruba", "fortinet"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Systems Administration",
+]
+
+# 專案核心依賴套件
+dependencies = [
+    "netmiko >= 4.4.0",
+    "cryptography >= 42.0.0",
+    "requests >= 2.31.0", # 預留給未來串接 LINE/Slack 通知使用
+]
+
+[project.urls]
+Homepage = "https://github.com"
